@@ -1,0 +1,9 @@
+{
+    "vocab_size": 20000,
+    "max_length": 200,
+    "embedding_dim": 100,
+    "labels": {
+        "0": "FAKE NEWS",
+        "1": "REAL NEWS"
+    }
+}
